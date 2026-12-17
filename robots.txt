@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haseebrehman5000-a11y.github.io/trendymart-site/sitemap.xml
